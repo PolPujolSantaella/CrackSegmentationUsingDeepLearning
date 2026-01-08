@@ -1,0 +1,4 @@
+__pycache__/*
+outputs/best_model.pth
+src/__pycache__
+data/
